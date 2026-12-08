@@ -36,7 +36,7 @@ public class TaskService {
             throw new InvalidTaskDataException("Название задачи не должно быть пустым");
         }
 
-        System.out.println("debug: " + title);
+        log.debug("Creating task: titleLength={}", title.length());
         String normalizedTitle = title.trim();
         String normalizedDescription = description == null ? "" : description.trim();
         TaskPriority effectivePriority = priority == null ? TaskPriority.NORMAL : priority;
